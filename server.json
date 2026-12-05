@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Plainprobe/plainprobe-actors",
+  "title": "Plainprobe data tools (via official Apify MCP)",
+  "description": "Company enrichment by domain, YouTube transcripts, site e-mails, PDF to Markdown, tech stack, SEO",
+  "version": "1.0.2",
+  "websiteUrl": "https://plainprobe.github.io/for-ai-agents/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=plainprobe/company-enrichment-by-domain,plainprobe/company-registry-lookup,plainprobe/french-company-profile,plainprobe/company-hiring-signals,plainprobe/website-contact-finder,plainprobe/domain-tech-stack-intelligence,plainprobe/url-to-markdown,plainprobe/document-to-markdown,plainprobe/youtube-transcript-ai,plainprobe/website-seo-ai-readiness-audit,plainprobe/sitemap-url-extractor,plainprobe/bulk-url-status-checker,plainprobe/website-screenshot-monitor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, as 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Plainprobe/plainprobe-mcp",
+    "source": "github"
+  }
+}
