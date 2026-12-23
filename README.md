@@ -46,6 +46,16 @@ Every tool definition takes room in your agent's context. If you only need trans
 https://mcp.apify.com?tools=plainprobe/youtube-transcript-ai
 ```
 
+## Agent skill: find the exact moment something is said
+
+For coding agents that support [skills](https://github.com/vercel-labs/skills) (Claude Code, Cursor, Codex and others):
+
+```bash
+npx skills add Plainprobe/plainprobe-skills
+```
+
+[`youtube-quote-finder`](https://github.com/Plainprobe/plainprobe-skills/blob/main/skills/youtube-quote-finder/SKILL.md) searches YouTube captions and answers with a quote and a link to the second. It uses the Apify CLI and your own token.
+
 ## Example prompts
 
 - "Get the transcript of https://www.youtube.com/watch?v=jNQXAC9IVRw and quote it with timestamps."
