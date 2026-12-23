@@ -31,7 +31,7 @@ Only need YouTube? This plugin adds the transcript tool and two skills:
 /plugin install plainprobe-youtube@plainprobe
 ```
 
-### Clients that accept a remote URL with headers (Cursor, for example)
+### Clients that accept a remote URL with headers (Grok Build, formerly Cursor, for example)
 
 ```json
 {
