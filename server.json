@@ -3,7 +3,7 @@
   "name": "io.github.Plainprobe/plainprobe-actors",
   "title": "Plainprobe YouTube transcripts & URL to Markdown (via Apify MCP)",
   "description": "YouTube transcripts and clean Markdown from web pages, PDF, DOCX and PPTX, via the Apify MCP server",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "websiteUrl": "https://plainprobe.github.io/for-ai-agents/",
   "remotes": [
     {
@@ -12,8 +12,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Apify API token, as 'Bearer <apify-api-token>'",
-          "isRequired": true,
+          "description": "Optional. Leave empty to sign in with Apify (OAuth), or send an Apify API token as 'Bearer <apify-api-token>'",
+          "isRequired": false,
           "isSecret": true
         }
       ]

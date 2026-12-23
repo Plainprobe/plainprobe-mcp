@@ -8,7 +8,8 @@ Two tools for AI agents that need to read the web, served through the official [
 | [`plainprobe/url-to-markdown`](https://apify.com/plainprobe/url-to-markdown) | Clean Markdown from web pages, PDF, DOCX and PPTX: main content, tables, title, author, date, token count. | First 100 pages free (until 31 January 2027), then $1 per 1,000. Failed pages are free. |
 
 - **Transport:** streamable HTTP. Nothing to install.
-- **Auth:** your own Apify API token, from [Apify Console > Settings > Integrations](https://console.apify.com/settings/integrations). Usage is billed to your Apify account.
+- **Auth:** sign in with Apify (OAuth) in clients that support it, or send an Apify API token from [Apify Console > Settings > Integrations](https://console.apify.com/settings/integrations). Usage is billed to your Apify account.
+- **No Apify account:** an agent can buy a prepaid token, from $1, through [Apify agentic payments](https://docs.apify.com/agents/payments). It works like an API token and expires after 14 days.
 - **Registry name:** `io.github.Plainprobe/plainprobe-actors`
 
 This is not a separate server: the endpoint is Apify's, limited to these two tools with the `tools=` parameter.
@@ -19,6 +20,15 @@ This is not a separate server: the endpoint is Apify's, limited to these two too
 
 ```bash
 claude mcp add --transport http plainprobe "https://mcp.apify.com?tools=plainprobe/youtube-transcript-ai,plainprobe/url-to-markdown" --header "Authorization: Bearer <YOUR_APIFY_TOKEN>"
+```
+
+To sign in instead, leave out `--header` and its value, then run `/mcp` in Claude Code.
+
+Only need YouTube? This plugin adds the transcript tool and two skills:
+
+```
+/plugin marketplace add Plainprobe/plainprobe-skills
+/plugin install plainprobe-youtube@plainprobe
 ```
 
 ### Clients that accept a remote URL with headers (Cursor, for example)
